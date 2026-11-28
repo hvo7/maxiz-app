@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "content_version": "f1369606ee9df78b",
+  "created_at": "2026-11-28T15:51:32+00:00",
+  "kdf": {
+    "name": "PBKDF2",
+    "hash": "SHA-256",
+    "iterations": 600000,
+    "salt": "m90+cxJVaFLHL4iUtArgOQ=="
+  },
+  "check": "mpRjmsl7Pht2lH2qyB95q8z9GrJOyi77Ox4uyMXLbkzzXaIXXxNDi9cKni7QXg==",
+  "pack": "pack-f1369606ee9df78b.bin",
+  "question_count": 52
+}

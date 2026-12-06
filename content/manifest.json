@@ -1,14 +1,15 @@
 {
   "format": 1,
-  "content_version": "9edcfc9ba08a096b",
-  "created_at": "2026-12-06T18:47:51+00:00",
+  "content_version": "fcbe2f0a09564300",
+  "created_at": "2026-12-06T19:36:05+00:00",
   "kdf": {
     "name": "PBKDF2",
     "hash": "SHA-256",
     "iterations": 600000,
     "salt": "m90+cxJVaFLHL4iUtArgOQ=="
   },
-  "check": "6fXeyook3LNF9+WDb8bBpXjolewIyzohlUi4qLScyqD4WJWAC5ARbfMeJ651cQ==",
-  "pack": "pack-9edcfc9ba08a096b.bin",
-  "question_count": 673
+  "check": "lU2hDKZxUVxs2s0EI+K+pb5C1jsdv5uhcNq2u7HCdHlDMa5bs2CSFV5JJRR7vA==",
+  "pack": "pack-fcbe2f0a09564300.bin",
+  "question_count": 675,
+  "printed_count": 1666
 }
